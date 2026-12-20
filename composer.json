@@ -10,9 +10,11 @@
         "illuminate/contracts": "^13.0",
         "illuminate/database": "^13.0",
         "illuminate/events": "^13.0",
+        "illuminate/filesystem": "^13.0",
         "illuminate/support": "^13.0",
         "illuminate/validation": "^13.0",
-        "nesbot/carbon": "^3.8"
+        "nesbot/carbon": "^3.8",
+        "spatie/laravel-model-states": "^2.14"
     },
     "require-dev": {
         "larastan/larastan": "^3.16",
@@ -23,6 +25,7 @@
     },
     "autoload": {
         "psr-4": {
+            "AiNostra\\Documents\\": "packages/documents/src/",
             "AiNostra\\Lifecycle\\": "packages/lifecycle/src/",
             "AiNostra\\PartialDate\\": "packages/partial-date/src/",
             "AiNostra\\Periods\\": "packages/periods/src/",
@@ -31,6 +34,7 @@
     },
     "autoload-dev": {
         "psr-4": {
+            "AiNostra\\Documents\\Tests\\": "packages/documents/tests/",
             "AiNostra\\Lifecycle\\Tests\\": "packages/lifecycle/tests/",
             "AiNostra\\PartialDate\\Tests\\": "packages/partial-date/tests/",
             "AiNostra\\Periods\\Tests\\": "packages/periods/tests/",
@@ -38,6 +42,7 @@
         }
     },
     "replace": {
+        "ai-nostra/documents": "self.version",
         "ai-nostra/lifecycle": "self.version",
         "ai-nostra/partial-date": "self.version",
         "ai-nostra/periods": "self.version",
@@ -65,10 +70,12 @@
     "extra": {
         "laravel": {
             "aliases": {
+                "Documents": "AiNostra\\Documents\\Facades\\Documents",
                 "Lifecycle": "AiNostra\\Lifecycle\\Facades\\Lifecycle",
                 "Verifications": "AiNostra\\Verification\\Facades\\Verifications"
             },
             "providers": [
+                "AiNostra\\Documents\\DocumentsServiceProvider",
                 "AiNostra\\Lifecycle\\LifecycleServiceProvider",
                 "AiNostra\\PartialDate\\PartialDateServiceProvider",
                 "AiNostra\\Periods\\PeriodsServiceProvider",
