@@ -1,0 +1,56 @@
+{
+    "name": "ai-nostra/person-documents",
+    "description": "Bridge between ai-nostra/persons and ai-nostra/documents: person document types, subject adapters, and life events created or proposed from registered documents.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["laravel", "persons", "documents", "civil registry", "bridge"],
+    "homepage": "https://github.com/AI-nostra/person-documents",
+    "support": {
+        "issues": "https://github.com/AI-nostra/ecosystem/issues",
+        "source": "https://github.com/AI-nostra/person-documents"
+    },
+    "require": {
+        "php": "^8.4",
+        "ai-nostra/documents": "^0.2",
+        "ai-nostra/lifecycle": "^0.2",
+        "ai-nostra/lifecycle-documents": "^0.2",
+        "ai-nostra/partial-date": "^0.2",
+        "ai-nostra/persons": "^0.2",
+        "ai-nostra/verification": "^0.2",
+        "illuminate/contracts": "^13.0",
+        "illuminate/events": "^13.0",
+        "illuminate/support": "^13.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^11.5",
+        "pestphp/pest": "^5.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "AiNostra\\PersonDocuments\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "AiNostra\\PersonDocuments\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "AiNostra\\PersonDocuments\\PersonDocumentsServiceProvider"
+            ],
+            "aliases": {
+                "PersonDocuments": "AiNostra\\PersonDocuments\\Facades\\PersonDocuments"
+            }
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
