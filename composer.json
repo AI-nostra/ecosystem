@@ -11,6 +11,7 @@
         "illuminate/database": "^13.0",
         "illuminate/events": "^13.0",
         "illuminate/filesystem": "^13.0",
+        "illuminate/log": "^13.0",
         "illuminate/support": "^13.0",
         "illuminate/validation": "^13.0",
         "nesbot/carbon": "^3.8",
@@ -29,6 +30,7 @@
             "AiNostra\\Lifecycle\\": "packages/lifecycle/src/",
             "AiNostra\\PartialDate\\": "packages/partial-date/src/",
             "AiNostra\\Periods\\": "packages/periods/src/",
+            "AiNostra\\Persons\\": "packages/persons/src/",
             "AiNostra\\Verification\\": "packages/verification/src/"
         }
     },
@@ -38,6 +40,7 @@
             "AiNostra\\Lifecycle\\Tests\\": "packages/lifecycle/tests/",
             "AiNostra\\PartialDate\\Tests\\": "packages/partial-date/tests/",
             "AiNostra\\Periods\\Tests\\": "packages/periods/tests/",
+            "AiNostra\\Persons\\Tests\\": "packages/persons/tests/",
             "AiNostra\\Verification\\Tests\\": "packages/verification/tests/"
         }
     },
@@ -46,7 +49,8 @@
         "ai-nostra/lifecycle": "self.version",
         "ai-nostra/partial-date": "self.version",
         "ai-nostra/periods": "self.version",
-        "ai-nostra/verification": "self.version"
+        "ai-nostra/verification": "self.version",
+        "ai-nostra/persons": "self.version"
     },
     "scripts": {
         "test": "pest",
@@ -72,6 +76,7 @@
             "aliases": {
                 "Documents": "AiNostra\\Documents\\Facades\\Documents",
                 "Lifecycle": "AiNostra\\Lifecycle\\Facades\\Lifecycle",
+                "Persons": "AiNostra\\Persons\\Facades\\Persons",
                 "Verifications": "AiNostra\\Verification\\Facades\\Verifications"
             },
             "providers": [
@@ -79,6 +84,7 @@
                 "AiNostra\\Lifecycle\\LifecycleServiceProvider",
                 "AiNostra\\PartialDate\\PartialDateServiceProvider",
                 "AiNostra\\Periods\\PeriodsServiceProvider",
+                "AiNostra\\Persons\\PersonsServiceProvider",
                 "AiNostra\\Verification\\VerificationServiceProvider"
             ]
         }
