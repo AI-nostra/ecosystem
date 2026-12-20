@@ -1,0 +1,54 @@
+{
+    "name": "ai-nostra/persons",
+    "description": "Register persons through life events for Laravel: birth, name changes, death and corrections, with partial dates, a rebuildable projection and duplicate detection.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["laravel", "persons", "people", "civil registry", "life events", "partial dates"],
+    "homepage": "https://github.com/AI-nostra/persons",
+    "support": {
+        "issues": "https://github.com/AI-nostra/ecosystem/issues",
+        "source": "https://github.com/AI-nostra/persons"
+    },
+    "require": {
+        "php": "^8.4",
+        "ai-nostra/lifecycle": "^0.2",
+        "ai-nostra/partial-date": "^0.2",
+        "illuminate/contracts": "^13.0",
+        "illuminate/database": "^13.0",
+        "illuminate/events": "^13.0",
+        "illuminate/log": "^13.0",
+        "illuminate/support": "^13.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^11.5",
+        "pestphp/pest": "^5.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "AiNostra\\Persons\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "AiNostra\\Persons\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "AiNostra\\Persons\\PersonsServiceProvider"
+            ],
+            "aliases": {
+                "Persons": "AiNostra\\Persons\\Facades\\Persons"
+            }
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

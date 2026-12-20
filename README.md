@@ -16,7 +16,7 @@ split automatically into its own read-only repository and published to Packagist
 | [`ai-nostra/lifecycle`](packages/lifecycle) | Generic | Ready for 0.2 |
 | [`ai-nostra/documents`](packages/documents) | Generic | Ready for 0.2 |
 | [`ai-nostra/verification`](packages/verification) | Generic | Ready for 0.2 |
-| `ai-nostra/persons` | Domain | Planned |
+| [`ai-nostra/persons`](packages/persons) | Domain | Ready for 0.2 |
 | `ai-nostra/person-documents` | Bridge | Planned |
 | `ai-nostra/lifecycle-documents` | Bridge | Planned |
 
