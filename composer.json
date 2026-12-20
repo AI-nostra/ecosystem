@@ -6,7 +6,11 @@
     "homepage": "https://github.com/AI-nostra/ecosystem",
     "require": {
         "php": "^8.4",
-        "illuminate/support": "^13.0"
+        "illuminate/contracts": "^13.0",
+        "illuminate/database": "^13.0",
+        "illuminate/support": "^13.0",
+        "illuminate/validation": "^13.0",
+        "nesbot/carbon": "^3.8"
     },
     "require-dev": {
         "larastan/larastan": "^3.16",
