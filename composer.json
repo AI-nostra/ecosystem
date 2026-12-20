@@ -25,20 +25,23 @@
         "psr-4": {
             "AiNostra\\Lifecycle\\": "packages/lifecycle/src/",
             "AiNostra\\PartialDate\\": "packages/partial-date/src/",
-            "AiNostra\\Periods\\": "packages/periods/src/"
+            "AiNostra\\Periods\\": "packages/periods/src/",
+            "AiNostra\\Verification\\": "packages/verification/src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
             "AiNostra\\Lifecycle\\Tests\\": "packages/lifecycle/tests/",
             "AiNostra\\PartialDate\\Tests\\": "packages/partial-date/tests/",
-            "AiNostra\\Periods\\Tests\\": "packages/periods/tests/"
+            "AiNostra\\Periods\\Tests\\": "packages/periods/tests/",
+            "AiNostra\\Verification\\Tests\\": "packages/verification/tests/"
         }
     },
     "replace": {
+        "ai-nostra/lifecycle": "self.version",
         "ai-nostra/partial-date": "self.version",
         "ai-nostra/periods": "self.version",
-        "ai-nostra/lifecycle": "self.version"
+        "ai-nostra/verification": "self.version"
     },
     "scripts": {
         "test": "pest",
@@ -62,12 +65,14 @@
     "extra": {
         "laravel": {
             "aliases": {
-                "Lifecycle": "AiNostra\\Lifecycle\\Facades\\Lifecycle"
+                "Lifecycle": "AiNostra\\Lifecycle\\Facades\\Lifecycle",
+                "Verifications": "AiNostra\\Verification\\Facades\\Verifications"
             },
             "providers": [
                 "AiNostra\\Lifecycle\\LifecycleServiceProvider",
                 "AiNostra\\PartialDate\\PartialDateServiceProvider",
-                "AiNostra\\Periods\\PeriodsServiceProvider"
+                "AiNostra\\Periods\\PeriodsServiceProvider",
+                "AiNostra\\Verification\\VerificationServiceProvider"
             ]
         }
     }
