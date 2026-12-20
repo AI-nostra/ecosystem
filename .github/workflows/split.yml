@@ -25,7 +25,16 @@ jobs:
         package: [partial-date]
 
     steps:
-      - uses: actions/checkout@v4
+      - name: Require SPLIT_TOKEN
+        env:
+          SPLIT_TOKEN: ${{ secrets.SPLIT_TOKEN }}
+        run: |
+          if [ -z "$SPLIT_TOKEN" ]; then
+            echo "::error::The SPLIT_TOKEN secret is not set, so nothing can be pushed to AI-nostra/${{ matrix.package }}."
+            exit 1
+          fi
+
+      - uses: actions/checkout@v5
         with:
           fetch-depth: 0
 
