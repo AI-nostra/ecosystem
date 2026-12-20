@@ -22,7 +22,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        package: [partial-date, periods, lifecycle, verification, documents, persons]
+        package: [partial-date, periods, lifecycle, verification, documents, persons, lifecycle-documents, person-documents]
 
     steps:
       - name: Require SPLIT_TOKEN

@@ -27,9 +27,11 @@
     "autoload": {
         "psr-4": {
             "AiNostra\\Documents\\": "packages/documents/src/",
+            "AiNostra\\LifecycleDocuments\\": "packages/lifecycle-documents/src/",
             "AiNostra\\Lifecycle\\": "packages/lifecycle/src/",
             "AiNostra\\PartialDate\\": "packages/partial-date/src/",
             "AiNostra\\Periods\\": "packages/periods/src/",
+            "AiNostra\\PersonDocuments\\": "packages/person-documents/src/",
             "AiNostra\\Persons\\": "packages/persons/src/",
             "AiNostra\\Verification\\": "packages/verification/src/"
         }
@@ -37,9 +39,11 @@
     "autoload-dev": {
         "psr-4": {
             "AiNostra\\Documents\\Tests\\": "packages/documents/tests/",
+            "AiNostra\\LifecycleDocuments\\Tests\\": "packages/lifecycle-documents/tests/",
             "AiNostra\\Lifecycle\\Tests\\": "packages/lifecycle/tests/",
             "AiNostra\\PartialDate\\Tests\\": "packages/partial-date/tests/",
             "AiNostra\\Periods\\Tests\\": "packages/periods/tests/",
+            "AiNostra\\PersonDocuments\\Tests\\": "packages/person-documents/tests/",
             "AiNostra\\Persons\\Tests\\": "packages/persons/tests/",
             "AiNostra\\Verification\\Tests\\": "packages/verification/tests/"
         }
@@ -49,8 +53,10 @@
         "ai-nostra/lifecycle": "self.version",
         "ai-nostra/partial-date": "self.version",
         "ai-nostra/periods": "self.version",
+        "ai-nostra/persons": "self.version",
         "ai-nostra/verification": "self.version",
-        "ai-nostra/persons": "self.version"
+        "ai-nostra/lifecycle-documents": "self.version",
+        "ai-nostra/person-documents": "self.version"
     },
     "scripts": {
         "test": "pest",
@@ -75,15 +81,19 @@
         "laravel": {
             "aliases": {
                 "Documents": "AiNostra\\Documents\\Facades\\Documents",
+                "EventDocuments": "AiNostra\\LifecycleDocuments\\Facades\\EventDocuments",
                 "Lifecycle": "AiNostra\\Lifecycle\\Facades\\Lifecycle",
+                "PersonDocuments": "AiNostra\\PersonDocuments\\Facades\\PersonDocuments",
                 "Persons": "AiNostra\\Persons\\Facades\\Persons",
                 "Verifications": "AiNostra\\Verification\\Facades\\Verifications"
             },
             "providers": [
                 "AiNostra\\Documents\\DocumentsServiceProvider",
+                "AiNostra\\LifecycleDocuments\\LifecycleDocumentsServiceProvider",
                 "AiNostra\\Lifecycle\\LifecycleServiceProvider",
                 "AiNostra\\PartialDate\\PartialDateServiceProvider",
                 "AiNostra\\Periods\\PeriodsServiceProvider",
+                "AiNostra\\PersonDocuments\\PersonDocumentsServiceProvider",
                 "AiNostra\\Persons\\PersonsServiceProvider",
                 "AiNostra\\Verification\\VerificationServiceProvider"
             ]

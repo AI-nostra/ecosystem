@@ -1,0 +1,52 @@
+{
+    "name": "ai-nostra/lifecycle-documents",
+    "description": "Bridge between ai-nostra/lifecycle and ai-nostra/documents: links life events to the documents that prove them, in any domain.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["laravel", "lifecycle", "documents", "evidence", "bridge"],
+    "homepage": "https://github.com/AI-nostra/lifecycle-documents",
+    "support": {
+        "issues": "https://github.com/AI-nostra/ecosystem/issues",
+        "source": "https://github.com/AI-nostra/lifecycle-documents"
+    },
+    "require": {
+        "php": "^8.4",
+        "ai-nostra/documents": "^0.2",
+        "ai-nostra/lifecycle": "^0.2",
+        "illuminate/contracts": "^13.0",
+        "illuminate/database": "^13.0",
+        "illuminate/support": "^13.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^11.5",
+        "pestphp/pest": "^5.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "AiNostra\\LifecycleDocuments\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "AiNostra\\LifecycleDocuments\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "AiNostra\\LifecycleDocuments\\LifecycleDocumentsServiceProvider"
+            ],
+            "aliases": {
+                "EventDocuments": "AiNostra\\LifecycleDocuments\\Facades\\EventDocuments"
+            }
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
