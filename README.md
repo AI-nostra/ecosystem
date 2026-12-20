@@ -13,7 +13,7 @@ split automatically into its own read-only repository and published to Packagist
 | --- | --- | --- |
 | [`ai-nostra/partial-date`](packages/partial-date) | Foundation | Ready for 0.1 |
 | [`ai-nostra/periods`](packages/periods) | Foundation | Ready for 0.2 |
-| `ai-nostra/lifecycle` | Generic | Planned |
+| [`ai-nostra/lifecycle`](packages/lifecycle) | Generic | Ready for 0.2 |
 | `ai-nostra/documents` | Generic | Planned |
 | `ai-nostra/verification` | Generic | Planned |
 | `ai-nostra/persons` | Domain | Planned |
