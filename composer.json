@@ -21,16 +21,19 @@
     },
     "autoload": {
         "psr-4": {
-            "AiNostra\\PartialDate\\": "packages/partial-date/src/"
+            "AiNostra\\PartialDate\\": "packages/partial-date/src/",
+            "AiNostra\\Periods\\": "packages/periods/src/"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "AiNostra\\PartialDate\\Tests\\": "packages/partial-date/tests/"
+            "AiNostra\\PartialDate\\Tests\\": "packages/partial-date/tests/",
+            "AiNostra\\Periods\\Tests\\": "packages/periods/tests/"
         }
     },
     "replace": {
-        "ai-nostra/partial-date": "self.version"
+        "ai-nostra/partial-date": "self.version",
+        "ai-nostra/periods": "self.version"
     },
     "scripts": {
         "test": "pest",
@@ -54,7 +57,8 @@
     "extra": {
         "laravel": {
             "providers": [
-                "AiNostra\\PartialDate\\PartialDateServiceProvider"
+                "AiNostra\\PartialDate\\PartialDateServiceProvider",
+                "AiNostra\\Periods\\PeriodsServiceProvider"
             ]
         }
     }

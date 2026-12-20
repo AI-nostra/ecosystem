@@ -7,8 +7,8 @@
          failOnWarning="true"
          failOnRisky="true">
     <testsuites>
-        <testsuite name="partial-date">
-            <directory>packages/partial-date/tests</directory>
+        <testsuite name="packages">
+            <directory>packages/*/tests</directory>
         </testsuite>
     </testsuites>
     <source>
