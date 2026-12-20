@@ -20,7 +20,7 @@
         "illuminate/filesystem": "^13.0",
         "illuminate/support": "^13.0",
         "illuminate/validation": "^13.0",
-        "spatie/laravel-model-states": "^2.14"
+        "spatie/laravel-model-states": "^2.14.4"
     },
     "require-dev": {
         "orchestra/testbench": "^11.5",
