@@ -8,3 +8,5 @@ parameters:
   excludePaths:
     - packages/*/vendor/*
   tmpDir: build/phpstan
+  stubFiles:
+    - stubs/Blueprint.stub

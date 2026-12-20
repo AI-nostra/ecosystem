@@ -1,0 +1,13 @@
+<?php
+
+namespace Illuminate\Database\Schema;
+
+/**
+ * Schema macros registered by the AI Nostra packages, for static analysis.
+ *
+ * @method void partialDate(string $column, bool $bounds = true, bool $nullable = false) ai-nostra/partial-date
+ * @method void dropPartialDate(string $column, bool $bounds = true) ai-nostra/partial-date
+ * @method void validity(string $from = 'valid_from', string $until = 'valid_until') ai-nostra/periods
+ * @method void dropValidity(string $from = 'valid_from', string $until = 'valid_until') ai-nostra/periods
+ */
+class Blueprint {}
