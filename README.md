@@ -11,7 +11,7 @@ split automatically into its own read-only repository and published to Packagist
 
 | Package | Layer | Status |
 | --- | --- | --- |
-| [`ai-nostra/partial-date`](packages/partial-date) | Foundation | Skeleton |
+| [`ai-nostra/partial-date`](packages/partial-date) | Foundation | Ready for 0.1 |
 | `ai-nostra/periods` | Foundation | Planned |
 | `ai-nostra/lifecycle` | Generic | Planned |
 | `ai-nostra/documents` | Generic | Planned |
