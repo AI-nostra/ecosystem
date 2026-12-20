@@ -1,0 +1,49 @@
+# AI Nostra ecosystem
+
+Laravel packages for registering persons, recording their life events and storing the documents
+issued to them. Generic engines (lifecycle, documents, verification) are reusable for legal
+entities, animals, vehicles and other domains.
+
+This is the **monorepo**: all development, issues and pull requests happen here. Each package is
+split automatically into its own read-only repository and published to Packagist.
+
+## Packages
+
+| Package | Layer | Status |
+| --- | --- | --- |
+| [`ai-nostra/partial-date`](packages/partial-date) | Foundation | Skeleton |
+| `ai-nostra/periods` | Foundation | Planned |
+| `ai-nostra/lifecycle` | Generic | Planned |
+| `ai-nostra/documents` | Generic | Planned |
+| `ai-nostra/verification` | Generic | Planned |
+| `ai-nostra/persons` | Domain | Planned |
+| `ai-nostra/person-documents` | Bridge | Planned |
+| `ai-nostra/lifecycle-documents` | Bridge | Planned |
+
+## Requirements
+
+- PHP 8.4 or newer (versions with active support)
+- Laravel 13
+
+## Development
+
+```bash
+composer install
+composer test      # Pest, all packages
+composer lint      # Pint, code style
+composer analyse   # Larastan
+composer check     # all of the above
+```
+
+Adding a package: create `packages/<name>/` with its own `composer.json`, then run
+`vendor/bin/monorepo-builder merge` to update the root `composer.json`, and add the package to the
+matrices in `.github/workflows/tests.yml` and `.github/workflows/split.yml`.
+
+## Versioning
+
+Semantic versioning, starting at `0.x`. All packages share one version number and are tagged
+together from this repository.
+
+## License
+
+MIT. See [LICENSE](LICENSE).

@@ -1,0 +1,57 @@
+{
+    "name": "ai-nostra/ecosystem",
+    "description": "Monorepo for the AI Nostra Laravel packages: persons, life events, documents and their foundations.",
+    "type": "project",
+    "license": "MIT",
+    "homepage": "https://github.com/AI-nostra/ecosystem",
+    "require": {
+        "php": "^8.4",
+        "illuminate/support": "^13.0"
+    },
+    "require-dev": {
+        "larastan/larastan": "^3.16",
+        "laravel/pint": "^1.33",
+        "orchestra/testbench": "^11.5",
+        "pestphp/pest": "^5.4",
+        "symplify/monorepo-builder": "^12.7"
+    },
+    "autoload": {
+        "psr-4": {
+            "AiNostra\\PartialDate\\": "packages/partial-date/src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "AiNostra\\PartialDate\\Tests\\": "packages/partial-date/tests/"
+        }
+    },
+    "replace": {
+        "ai-nostra/partial-date": "self.version"
+    },
+    "scripts": {
+        "test": "pest",
+        "lint": "pint --test",
+        "format": "pint",
+        "analyse": "phpstan analyse --memory-limit=1G",
+        "check": [
+            "@lint",
+            "@analyse",
+            "@test"
+        ]
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "extra": {
+        "laravel": {
+            "providers": [
+                "AiNostra\\PartialDate\\PartialDateServiceProvider"
+            ]
+        }
+    }
+}
