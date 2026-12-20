@@ -1,0 +1,57 @@
+{
+    "name": "ai-nostra/documents",
+    "description": "A generic document engine for Laravel: document types, polymorphic subjects and issuers, validity states, entitlements, relations, files, expiry and verification.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["laravel", "documents", "passport", "id-card", "license", "certificate", "expiry"],
+    "homepage": "https://github.com/AI-nostra/documents",
+    "support": {
+        "issues": "https://github.com/AI-nostra/ecosystem/issues",
+        "source": "https://github.com/AI-nostra/documents"
+    },
+    "require": {
+        "php": "^8.4",
+        "ai-nostra/partial-date": "^0.2",
+        "ai-nostra/periods": "^0.2",
+        "ai-nostra/verification": "^0.2",
+        "illuminate/console": "^13.0",
+        "illuminate/contracts": "^13.0",
+        "illuminate/database": "^13.0",
+        "illuminate/filesystem": "^13.0",
+        "illuminate/support": "^13.0",
+        "illuminate/validation": "^13.0",
+        "spatie/laravel-model-states": "^2.14.4"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^11.5",
+        "pestphp/pest": "^5.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "AiNostra\\Documents\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "AiNostra\\Documents\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "AiNostra\\Documents\\DocumentsServiceProvider"
+            ],
+            "aliases": {
+                "Documents": "AiNostra\\Documents\\Facades\\Documents"
+            }
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}

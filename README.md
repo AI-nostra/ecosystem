@@ -14,7 +14,7 @@ split automatically into its own read-only repository and published to Packagist
 | [`ai-nostra/partial-date`](packages/partial-date) | Foundation | Ready for 0.1 |
 | [`ai-nostra/periods`](packages/periods) | Foundation | Ready for 0.2 |
 | [`ai-nostra/lifecycle`](packages/lifecycle) | Generic | Ready for 0.2 |
-| `ai-nostra/documents` | Generic | Planned |
+| [`ai-nostra/documents`](packages/documents) | Generic | Ready for 0.2 |
 | [`ai-nostra/verification`](packages/verification) | Generic | Ready for 0.2 |
 | `ai-nostra/persons` | Domain | Planned |
 | `ai-nostra/person-documents` | Bridge | Planned |
